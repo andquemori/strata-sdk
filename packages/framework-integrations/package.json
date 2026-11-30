@@ -1,0 +1,16 @@
+{
+  "name": "@andq/strata-framework-integrations",
+  "version": "1.0.0",
+  "description": "Ready-to-use tool wrappers for STRATA and BODY across Vercel AI SDK, LangChain (JS & Python), and LlamaIndex (TS & Python).",
+  "license": "MIT",
+  "type": "module",
+  "peerDependencies": {
+    "@andq/strata": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andquemori/strata-sdk.git",
+    "directory": "packages/framework-integrations"
+  },
+  "homepage": "https://strata.andque.com"
+}

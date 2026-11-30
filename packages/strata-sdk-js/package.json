@@ -1,0 +1,66 @@
+{
+  "name": "@andq/strata",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript/JavaScript SDK for STRATA (strata.andque.com) and BODY (body.andque.com): Japan 13-digit Corporate Number JCN KYB, NTA Qualified Invoice, FSA EDINET, MLIT Keishin, METI CSCL, MHLW Standards, CAA FFC/FOSHU & OEM Plant Codes, IAB ads.txt JCN, Zengin Cutoff, JPO Patents, MLIT Reinfolib, e-Stat, KAKENHI, Ekispert, and NIH DSLD 214,780 supplement X-Ray.",
+  "license": "MIT",
+  "author": "andQ Inc. (https://andque.com)",
+  "homepage": "https://strata.andque.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andquemori/strata-sdk.git",
+    "directory": "packages/strata-sdk-js"
+  },
+  "bugs": {
+    "url": "https://strata.andque.com/support"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "node ./scripts/build.mjs",
+    "typecheck": "../../node_modules/.bin/tsc --noEmit",
+    "test": "npm run build && node --test ./test/live-smoke.test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "strata",
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "nlweb",
+    "japan",
+    "kyb",
+    "jcn",
+    "nta-invoice",
+    "edinet",
+    "keishin",
+    "cscl",
+    "mhlw",
+    "caa",
+    "zengin",
+    "jpo",
+    "estat",
+    "dsld",
+    "ai-agents"
+  ],
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,0 +1,69 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "strata-jp"
+version = "1.0.0"
+description = "Zero-dependency Python SDK for STRATA Japan Corporate & Regulatory Registry API (JCN, NTA Invoice, EDINET, Keishin, CSCL, MHLW, CAA, Zengin, Patents, Reinfolib, MCP, x402) and BODY Supplement X-Ray (NIH DSLD 214,780)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "andQ" }
+]
+keywords = [
+  "japan",
+  "kyb",
+  "corporate-number",
+  "jcn",
+  "edinet",
+  "keishin",
+  "patent",
+  "reinfolib",
+  "estat",
+  "kakenhi",
+  "dsld",
+  "mcp",
+  "x402",
+  "nlweb"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Legal Industry",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://strata.andque.com"
+Documentation = "https://strata.andque.com/llms-full.txt"
+Repository = "https://github.com/andquemori/strata-sdk"
+Issues = "https://github.com/andquemori/strata-sdk/issues"
+Support = "https://strata.andque.com/support"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/strata_jp"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src",
+  "/tests",
+  "/README.md",
+  "/LICENSE",
+  "/pyproject.toml"
+]

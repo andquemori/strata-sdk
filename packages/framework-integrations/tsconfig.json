@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@andq/strata": ["../strata-sdk-js/dist/index.d.ts"]
+    }
+  },
+  "include": [
+    "vercel-ai-sdk/**/*.ts",
+    "langchain-js/**/*.ts",
+    "llamaindex/**/*.ts"
+  ]
+}
