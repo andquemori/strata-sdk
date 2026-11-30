@@ -4,8 +4,12 @@ from __future__ import annotations
 
 import io
 import json
+from pathlib import Path
+import sys
 import unittest
 import urllib.request
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from strata_jp import (
     BODY_MCP_TOOLS,
